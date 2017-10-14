@@ -7,6 +7,8 @@
 * Refatorar formulário de cadastro do cliente
 * Realmente esconder campos no cadastro do cliente
 * Poder adicionar vários dependentes para um active_client no cadastro de cliente - front-end
+* Problema com campo FormsyDate 
+* Submissão de endereço não está funcionando
 
 ***Automatização de cálculos***
 
@@ -31,6 +33,7 @@
 * Change password form
 * Implementar layout da lista de usuários
 * Timelimit
+* AllowAny nas páginas de Login e Reset
 
 ***Gerenciamento de administradores***
 
@@ -40,6 +43,7 @@
 * Criar data table de funcionários
 * Implementar comunicação com o front de funcionários
 * Implementar layout de funcionários
+* Separar view de Employee
 
 ***Determinação de objetivos***
 
@@ -77,22 +81,21 @@
 * Testar patrimônio
 * Criar seed de população de bancos sobre os tipos de objetivos
 
+***Gerência de configuração de software***
 
-Organizar e documentar blueprint do serviço da GWX
-Organizar e documentar informações coletadas na entrevista com o assessor pleno
-Esboçar interações e fluxos de navegação do assessor pleno pela interface de cadastro de usuários.
-Configurar integração contínua
-Script de suporte ao desenvolvimento
-Criar roles de permissões
-Separar auth do app client
-Permissões de acesso a rota
-Separar view de Employee
-Problema com campo FormsyDate 
-AllowAny nas páginas de Login e Reset
-Criar métodos para FECTH na API
-Criar dispache da arquitetura flux
-Consertar integrações contínuas
-Submissão de endereço não está funcionando
+* Configurar integração contínua
+* Script de suporte ao desenvolvimento
+* Consertar integrações contínuas
+
+***Gerais***
+
+* Criar métodos para FECTH na API
+* Criar dispache da arquitetura flux
+* Separar auth do app client
+* Criar roles de permissões
+* Permissões de acesso a rota
+
+
  
  
  
