@@ -22,6 +22,16 @@
 
 * Login
 * Change password form
+* Implementar validações das models
+
+***Gerenciamento de administradores***
+
+* Utilizar as roles para rotas existentes
+* Criar models de funcionários
+* Criar factory para funcionários
+* Criar data table de funcionários
+* Implementar comunicação com o front de funcionários
+* Implementar layout de funcionários
 
 ***Determinação de objetivos***
 
@@ -32,16 +42,9 @@ Esboçar interações e fluxos de navegação do assessor pleno pela interface d
 Configurar integração contínua
 Script de suporte ao desenvolvimento
 Criar roles de permissões
-Utilizar as roles para rotas existentes
-Criar models de funcionários
-Criar factory para funcionários
-Criar data table de funcionários
-Implementar comunicação com o front de funcionários
-Implementar layout de funcionários
 Implementar layout da lista de usuários
 Separar auth do app client
 Permissões de acesso a rota
-Implementar validações das models
 Patrimônio Atual não Utilizado como Investimentos
 Implementar CRUD de objetivos
 Criar factory de objetivos
