@@ -1,18 +1,30 @@
-Criar cliente
-Automação de cálculo de valor futuro
-Automação da fórmula de valor presente
-Automação de cálculo de prestações
-Automação de cálculo de diferença de taxa
-Automação de cálculo Taxa Equivalente
-Automação cálculo de Ganho Real Líquido Anual Sugerido
-Automação cálculo de Ganho Real Líquido Anual
-Automação de cálculo Ganho real anual
-Estimando Patrimônio
-Automação de cálculo de Patrimônio Atual Investimentos Imobilizado
-Estimar custo fixo
-Estimar sobras
-Estimar prestações
-Login
+***Cadastro de usuário***
+
+* Criar cliente
+
+***Automatização de cálculos***
+
+* Automação de cálculo de valor futuro
+* Automação da fórmula de valor presente
+* Automação de cálculo de prestações
+* Automação de cálculo de diferença de taxa
+* Automação de cálculo Taxa Equivalente
+* Automação cálculo de Ganho Real Líquido Anual Sugerido
+* Automação cálculo de Ganho Real Líquido Anual
+* Automação de cálculo Ganho real anual
+* Estimando Patrimônio
+* Automação de cálculo de Patrimônio Atual Investimentos Imobilizado
+* Estimar custo fixo
+* Estimar sobras
+* Estimar prestações
+
+***Gerenciamento de usuários***
+
+* Login
+* Change password form
+
+***Determinação de objetivos***
+
 Timelimit
 Organizar e documentar blueprint do serviço da GWX
 Organizar e documentar informações coletadas na entrevista com o assessor pleno
@@ -73,7 +85,6 @@ Calcular sobra necessária para aposentadoria
 Expectativa de aumento de renda atual
 Calcular o total gasto dos objetivos por ano
 Calcular sobras anuais para objetivos
-Change password form
 Patrimônio necessário para aposentadoria
 Calcular ganho real referente ao cdi
 Submissão de endereço não está funcionando
