@@ -1,6 +1,8 @@
 ***Cadastro de usuário***
 
 * Criar cliente - [Issue 11](https://github.com/DreamRich/DreamRich/issues/11)
+* Login - [Issue 26](https://github.com/DreamRich/DreamRich/issues/26)
+* Timelimit - [Issue 27](https://github.com/DreamRich/DreamRich/issues/27)
 * Implementar validações das models
 * Adicionar campos para seleção do estado e país no cadastro do cliente
 * Alterar formato da data durante a submissão
@@ -28,21 +30,21 @@
 
 ***Gerenciamento de usuários***
 
-* Login
 * Criar storage para login
 * Change password form
 * Implementar layout da lista de usuários
-* Timelimit
 * AllowAny nas páginas de Login e Reset
 
 ***Gerenciamento de administradores***
 
-* Utilizar as roles para rotas existentes
-* Criar models de funcionários
-* Criar factory para funcionários
-* Criar data table de funcionários
-* Implementar comunicação com o front de funcionários
-* Implementar layout de funcionários
+* Criar roles de permissões - [Issue 37](https://github.com/DreamRich/DreamRich/issues/37)
+* Utilizar as roles para rotas existentes - [Issue 38](https://github.com/DreamRich/DreamRich/issues/38)
+* Criar funcionários
+ * Criar models de funcionários - [Issue 39](https://github.com/DreamRich/DreamRich/issues/39)
+ * Criar factory para funcionários - [Issue 40](https://github.com/DreamRich/DreamRich/issues/40)
+ * Criar data table de funcionários - [Issue 41](https://github.com/DreamRich/DreamRich/issues/41)
+ * Implementar comunicação com o front de funcionários - [Issue 42](https://github.com/DreamRich/DreamRich/issues/42)
+ * Implementar layout de funcionários - [Issue 43](https://github.com/DreamRich/DreamRich/issues/43)
 * Separar view de Employee
 
 ***Determinação de objetivos***
@@ -83,8 +85,8 @@
 
 ***Gerência de configuração de software***
 
-* Configurar integração contínua
-* Script de suporte ao desenvolvimento
+* Configurar integração contínua - [Issue 31](https://github.com/DreamRich/DreamRich/issues/31)
+* Script de suporte ao desenvolvimento - [Issue 34](https://github.com/DreamRich/DreamRich/issues/34)
 * Consertar integrações contínuas
 
 ***Gerais***
@@ -92,7 +94,6 @@
 * Criar métodos para FECTH na API
 * Criar dispache da arquitetura flux
 * Separar auth do app client
-* Criar roles de permissões
 * Permissões de acesso a rota
 
 
