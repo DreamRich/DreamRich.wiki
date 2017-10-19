@@ -3,7 +3,7 @@
 * Criar cliente - [Issue 11](https://github.com/DreamRich/DreamRich/issues/11)
 * Login - [Issue 26](https://github.com/DreamRich/DreamRich/issues/26)
 * Timelimit - [Issue 27](https://github.com/DreamRich/DreamRich/issues/27)
-* Implementar validações das models
+* Implementar validações das models - [Issue 54](https://github.com/DreamRich/DreamRich/issues/54)
 * Adicionar campos para seleção do estado e país no cadastro do cliente
 * Alterar formato da data durante a submissão
 * Refatorar formulário de cadastro do cliente
@@ -40,15 +40,16 @@
 * Criar roles de permissões - [Issue 37](https://github.com/DreamRich/DreamRich/issues/37)
 * Utilizar as roles para rotas existentes - [Issue 38](https://github.com/DreamRich/DreamRich/issues/38)
 * Criar funcionários
- * Criar models de funcionários - [Issue 39](https://github.com/DreamRich/DreamRich/issues/39)
- * Criar factory para funcionários - [Issue 40](https://github.com/DreamRich/DreamRich/issues/40)
- * Criar data table de funcionários - [Issue 41](https://github.com/DreamRich/DreamRich/issues/41)
- * Implementar comunicação com o front de funcionários - [Issue 42](https://github.com/DreamRich/DreamRich/issues/42)
- * Implementar layout de funcionários - [Issue 43](https://github.com/DreamRich/DreamRich/issues/43)
+  * Criar models de funcionários - [Issue 39](https://github.com/DreamRich/DreamRich/issues/39)
+  * Criar factory para funcionários - [Issue 40](https://github.com/DreamRich/DreamRich/issues/40)
+  * Criar data table de funcionários - [Issue 41](https://github.com/DreamRich/DreamRich/issues/41)
+  * Implementar comunicação com o front de funcionários - [Issue 42](https://github.com/DreamRich/DreamRich/issues/42)
+  * Implementar layout de funcionários - [Issue 43](https://github.com/DreamRich/DreamRich/issues/43)
 * Separar view de Employee
 
 ***Determinação de objetivos***
 
+* Patrimônio Atual não Utilizado como Investimentos - [Issue 55](https://github.com/DreamRich/DreamRich/issues/55)
 * Implementar CRUD de objetivos
 * Criar factory de objetivos
 * Implementar gráfico de objetivos
@@ -65,7 +66,6 @@
 * Calcular sobras anuais para objetivos
 * Patrimônio necessário para aposentadoria
 * Calcular ganho real referente ao cdi
-* Patrimônio Atual não Utilizado como Investimentos
 * Implementar Patrimônio Atual Investimentos Líquido
 * Implementar Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta
 * Serializar Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta
@@ -91,10 +91,11 @@
 
 ***Gerais***
 
+* Separar auth do app client - [Issue 49](https://github.com/DreamRich/DreamRich/issues/49)
+* Permissões de acesso a rota - [Issue 52](https://github.com/DreamRich/DreamRich/issues/52)
 * Criar métodos para FECTH na API
 * Criar dispache da arquitetura flux
-* Separar auth do app client
-* Permissões de acesso a rota
+
 
 
  
