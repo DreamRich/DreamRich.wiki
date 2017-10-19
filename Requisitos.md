@@ -1,6 +1,6 @@
 ***Cadastro de usuário***
 
-* Criar cliente
+* Criar cliente - [Issue 11](https://github.com/DreamRich/DreamRich/issues/11)
 * Implementar validações das models
 * Adicionar campos para seleção do estado e país no cadastro do cliente
 * Alterar formato da data durante a submissão
@@ -12,19 +12,19 @@
 
 ***Automatização de cálculos***
 
-* Automação de cálculo de valor futuro
-* Automação da fórmula de valor presente
-* Automação de cálculo de prestações
-* Automação de cálculo de diferença de taxa
-* Automação de cálculo Taxa Equivalente
-* Automação cálculo de Ganho Real Líquido Anual Sugerido
-* Automação cálculo de Ganho Real Líquido Anual
-* Automação de cálculo Ganho real anual
-* Estimando Patrimônio
-* Automação de cálculo de Patrimônio Atual Investimentos Imobilizado
-* Estimar custo fixo
-* Estimar sobras
-* Estimar prestações
+* Automação de cálculo de valor futuro - [Issue 12](https://github.com/DreamRich/DreamRich/issues/12)
+* Automação da fórmula de valor presente - [Issue 13](https://github.com/DreamRich/DreamRich/issues/13)
+* Automação de cálculo de prestações - [Issue 14](https://github.com/DreamRich/DreamRich/issues/14)
+* Automação de cálculo de diferença de taxa - [Issue 15](https://github.com/DreamRich/DreamRich/issues/15)
+* Automação de cálculo Taxa Equivalente - [Issue 16](https://github.com/DreamRich/DreamRich/issues/16)
+* Automação cálculo de Ganho Real Líquido Anual Sugerido - [Issue 17](https://github.com/DreamRich/DreamRich/issues/17)
+* Automação cálculo de Ganho Real Líquido Anual - [Issue 18](https://github.com/DreamRich/DreamRich/issues/18)
+* Automação de cálculo Ganho real anual - [Issue 20](https://github.com/DreamRich/DreamRich/issues/20)
+* Estimar Patrimônio - [Issue 21](https://github.com/DreamRich/DreamRich/issues/21)
+* Automação de cálculo de Patrimônio Atual Investimentos Imobilizado - [Issue 22](https://github.com/DreamRich/DreamRich/issues/22)
+* Estimar custo fixo - [Issue 23](https://github.com/DreamRich/DreamRich/issues/23)
+* Estimar sobras - [Issue 24](https://github.com/DreamRich/DreamRich/issues/24)
+* Estimar prestações - [Issue 25](https://github.com/DreamRich/DreamRich/issues/25)
 
 ***Gerenciamento de usuários***
 
