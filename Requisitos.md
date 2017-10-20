@@ -1,4 +1,4 @@
-***Cadastro de usuário***
+## Cadastro de usuário
 
 * Criar cliente - [Issue 11](https://github.com/DreamRich/DreamRich/issues/11)
 * Login - [Issue 26](https://github.com/DreamRich/DreamRich/issues/26)
@@ -12,7 +12,7 @@
 * Problema com campo FormsyDate 
 * Submissão de endereço não está funcionando
 
-***Automatização de cálculos***
+## Automatização de cálculos
 
 * Automação de cálculo de valor futuro - [Issue 12](https://github.com/DreamRich/DreamRich/issues/12)
 * Automação da fórmula de valor presente - [Issue 13](https://github.com/DreamRich/DreamRich/issues/13)
@@ -28,14 +28,13 @@
 * Estimar sobras - [Issue 24](https://github.com/DreamRich/DreamRich/issues/24)
 * Estimar prestações - [Issue 25](https://github.com/DreamRich/DreamRich/issues/25)
 
-***Gerenciamento de usuários***
+## Gerenciamento de usuários
 
 * Criar storage para login
 * Change password form
-* Implementar layout da lista de usuários
 * AllowAny nas páginas de Login e Reset
 
-***Gerenciamento de administradores***
+## Gerenciamento de administradores
 
 * Criar roles de permissões - [Issue 37](https://github.com/DreamRich/DreamRich/issues/37)
 * Utilizar as roles para rotas existentes - [Issue 38](https://github.com/DreamRich/DreamRich/issues/38)
@@ -45,20 +44,31 @@
   * Criar data table de funcionários - [Issue 41](https://github.com/DreamRich/DreamRich/issues/41)
   * Implementar comunicação com o front de funcionários - [Issue 42](https://github.com/DreamRich/DreamRich/issues/42)
   * Implementar layout de funcionários - [Issue 43](https://github.com/DreamRich/DreamRich/issues/43)
+* Implementar layout da lista de usuários - [Issue 48](https://github.com/DreamRich/DreamRich/issues/48)
+
 * Separar view de Employee
 
-***Determinação de objetivos***
+## Determinação de objetivos
 
 * Patrimônio Atual não Utilizado como Investimentos - [Issue 55](https://github.com/DreamRich/DreamRich/issues/55)
-* Implementar CRUD de objetivos
-* Criar factory de objetivos
-* Implementar gráfico de objetivos
-* Serializar objetivos
-* Implementar formulário de objetivos 
-* Implementar layout da tela de objetivos
-* Implementar cálculos de objetivos
-* Formatar o valor total de objetivo no gráfico
-* Formatar a data inicial até a data de fim dos objetivos
+* Criar objetivos
+  * Implementar CRUD de objetivos - [Issue 56](https://github.com/DreamRich/DreamRich/issues/56)
+  * Criar factory de objetivos - [Issue 57](https://github.com/DreamRich/DreamRich/issues/57)
+  * Implementar gráfico de objetivos - [Issue 58](https://github.com/DreamRich/DreamRich/issues/58)
+  * Serializar objetivos - [Issue 59](https://github.com/DreamRich/DreamRich/issues/59)
+  * Implementar formulário de objetivos 
+  * Implementar layout da tela de objetivos
+  * Implementar cálculos de objetivos
+  * Formatar o valor total de objetivo no gráfico
+  * Formatar a data inicial até a data de fim dos objetivos
+
+## Plano de Investimento 
+
+* Determinar patrimônio atual
+  * Implementar Patrimônio Atual Investimentos Líquido - [Issue 64](https://github.com/DreamRich/DreamRich/issues/64)
+  * Serializar Patrimônio Atual Investimentos Líquido - [Issue 65](https://github.com/DreamRich/DreamRich/issues/65)
+  * Implementar Patrimônio Atual não Utilizado como Investimentos - [Issue 66](https://github.com/DreamRich/DreamRich/issues/66)
+  * Serializar Patrimônio Atual não Utilizado como Investimentos - - [Issue 67](https://github.com/DreamRich/DreamRich/issues/67)
 * Expectativa de aumento ou diminuição de custo fixos
 * Calcular sobra necessária para aposentadoria
 * Expectativa de aumento de renda atual
@@ -66,13 +76,9 @@
 * Calcular sobras anuais para objetivos
 * Patrimônio necessário para aposentadoria
 * Calcular ganho real referente ao cdi
-* Implementar Patrimônio Atual Investimentos Líquido
 * Implementar Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta
 * Serializar Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta
-* Implementar Patrimônio Atual Investimentos Líquido
-* Serializar Patrimônio Atual Investimentos Líquido
-* Implementar Patrimônio Atual não Utilizado como Investimentos
-* Serializar Patrimônio Atual não Utilizado como Investimentos
+
 * Implementar expectativas de aumento ou diminuição da renda
 * Implementar serialização das classes de patrimônio
 * Implementar formulário de patrimônio
@@ -83,13 +89,13 @@
 * Testar patrimônio
 * Criar seed de população de bancos sobre os tipos de objetivos
 
-***Gerência de configuração de software***
+## Gerência de configuração de software
 
 * Configurar integração contínua - [Issue 31](https://github.com/DreamRich/DreamRich/issues/31)
 * Script de suporte ao desenvolvimento - [Issue 34](https://github.com/DreamRich/DreamRich/issues/34)
 * Consertar integrações contínuas
 
-***Gerais***
+## Gerais
 
 * Separar auth do app client - [Issue 49](https://github.com/DreamRich/DreamRich/issues/49)
 * Permissões de acesso a rota - [Issue 52](https://github.com/DreamRich/DreamRich/issues/52)
