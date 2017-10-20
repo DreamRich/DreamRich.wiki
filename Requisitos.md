@@ -50,12 +50,12 @@
 
 ## Determinação de objetivos
 
-* Patrimônio Atual não Utilizado como Investimentos - [Issue 55](https://github.com/DreamRich/DreamRich/issues/55)
 * Criar objetivos
   * Implementar CRUD de objetivos - [Issue 56](https://github.com/DreamRich/DreamRich/issues/56)
   * Criar factory de objetivos - [Issue 57](https://github.com/DreamRich/DreamRich/issues/57)
   * Implementar gráfico de objetivos - [Issue 58](https://github.com/DreamRich/DreamRich/issues/58)
   * Serializar objetivos - [Issue 59](https://github.com/DreamRich/DreamRich/issues/59)
+  * Configurar urls (React/Django) - Objetivos - [Issue 73](https://github.com/DreamRich/DreamRich/issues/73)
   * Implementar formulário de objetivos 
   * Implementar layout da tela de objetivos
   * Implementar cálculos de objetivos
@@ -65,11 +65,24 @@
 ## Plano de Investimento 
 
 * Determinar patrimônio atual
+    * Patrimônio Atual não Utilizado como Investimentos - [Issue 55](https://github.com/DreamRich/DreamRich/issues/55)
   * Implementar Patrimônio Atual Investimentos Líquido - [Issue 64](https://github.com/DreamRich/DreamRich/issues/64)
   * Serializar Patrimônio Atual Investimentos Líquido - [Issue 65](https://github.com/DreamRich/DreamRich/issues/65)
   * Implementar Patrimônio Atual não Utilizado como Investimentos - [Issue 66](https://github.com/DreamRich/DreamRich/issues/66)
-  * Serializar Patrimônio Atual não Utilizado como Investimentos - - [Issue 67](https://github.com/DreamRich/DreamRich/issues/67)
-* Expectativa de aumento ou diminuição de custo fixos
+  * Serializar Patrimônio Atual não Utilizado como Investimentos - [Issue 67](https://github.com/DreamRich/DreamRich/issues/67)
+
+* Implementar expectativas de aumento ou diminuição da renda - [Issue 68](https://github.com/DreamRich/DreamRich/issues/68)
+
+* Estimar custo fixo
+  * Implementar formulário de custo fixo - [Issue 71](https://github.com/DreamRich/DreamRich/issues/71)
+  * Configurar urls (React/Django) - Custo fixo - [Issue 74](https://github.com/DreamRich/DreamRich/issues/74)
+
+* Estimar patrimônio
+  * Implementar serialização das classes de patrimônio - [Issue 69](https://github.com/DreamRich/DreamRich/issues/69)
+  * Configurar urls (React/Django) - Patrimônio - [Issue 72](https://github.com/DreamRich/DreamRich/issues/72)
+  * Testar patrimônio - [Issue 76](https://github.com/DreamRich/DreamRich/issues/76)
+
+* Expectativa de aumento ou diminuição de custos fixos
 * Calcular sobra necessária para aposentadoria
 * Expectativa de aumento de renda atual
 * Calcular o total gasto dos objetivos por ano
@@ -79,14 +92,7 @@
 * Implementar Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta
 * Serializar Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta
 
-* Implementar expectativas de aumento ou diminuição da renda
-* Implementar serialização das classes de patrimônio
 * Implementar formulário de patrimônio
-* Implementar formulário de custo fixo
-* Configurar urls (React/Django) - Patrimônio
-* Configurar urls (React/Django) - Objetivos
-* Configurar urls (React/Django) - Custo fixo
-* Testar patrimônio
 * Criar seed de população de bancos sobre os tipos de objetivos
 
 ## Gerência de configuração de software
