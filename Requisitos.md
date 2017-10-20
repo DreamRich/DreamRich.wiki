@@ -4,13 +4,17 @@
 * Login - [Issue 26](https://github.com/DreamRich/DreamRich/issues/26)
 * Timelimit - [Issue 27](https://github.com/DreamRich/DreamRich/issues/27)
 * Implementar validações das models - [Issue 54](https://github.com/DreamRich/DreamRich/issues/54)
-* Adicionar campos para seleção do estado e país no cadastro do cliente
-* Alterar formato da data durante a submissão
-* Refatorar formulário de cadastro do cliente
-* Realmente esconder campos no cadastro do cliente
-* Poder adicionar vários dependentes para um active_client no cadastro de cliente - front-end
-* Problema com campo FormsyDate 
+* Problema com campo FormsyDate - [Issue 78](https://github.com/DreamRich/DreamRich/issues/78)
+* Adicionar campos para seleção do estado e país no cadastro do cliente - [Issue 79](https://github.com/DreamRich/DreamRich/issues/79)
+* Alterar formato da data durante a submissão - [Issue 82](https://github.com/DreamRich/DreamRich/issues/82)
+* Refatorar formulário de cadastro do cliente - [Issue 84](https://github.com/DreamRich/DreamRich/issues/84)
+* Realmente esconder campos no cadastro do cliente - [Issue 87](https://github.com/DreamRich/DreamRich/issues/87)
+* AllowAny nas páginas de Login e Reset - [Issue 88](https://github.com/DreamRich/DreamRich/issues/88)
+* Criar storage para login - [Issue 91](https://github.com/DreamRich/DreamRich/issues/91)
+* Poder adicionar vários dependentes para um active_client no cadastro de cliente - front-end - [Issue 99](https://github.com/DreamRich/DreamRich/issues/99)
 * Submissão de endereço não está funcionando
+* Change password form
+
 
 ## Automatização de cálculos
 
@@ -30,42 +34,43 @@
 
 ## Gerenciamento de usuários
 
-* Criar storage para login
-* Change password form
-* AllowAny nas páginas de Login e Reset
-
 ## Gerenciamento de administradores
 
 * Criar roles de permissões - [Issue 37](https://github.com/DreamRich/DreamRich/issues/37)
 * Utilizar as roles para rotas existentes - [Issue 38](https://github.com/DreamRich/DreamRich/issues/38)
 * Criar funcionários
+
   * Criar models de funcionários - [Issue 39](https://github.com/DreamRich/DreamRich/issues/39)
   * Criar factory para funcionários - [Issue 40](https://github.com/DreamRich/DreamRich/issues/40)
   * Criar data table de funcionários - [Issue 41](https://github.com/DreamRich/DreamRich/issues/41)
   * Implementar comunicação com o front de funcionários - [Issue 42](https://github.com/DreamRich/DreamRich/issues/42)
   * Implementar layout de funcionários - [Issue 43](https://github.com/DreamRich/DreamRich/issues/43)
 * Implementar layout da lista de usuários - [Issue 48](https://github.com/DreamRich/DreamRich/issues/48)
-
-* Separar view de Employee
+* Separar view de Employee - [Issue 77](https://github.com/DreamRich/DreamRich/issues/77)
 
 ## Determinação de objetivos
 
 * Criar objetivos
+
   * Implementar CRUD de objetivos - [Issue 56](https://github.com/DreamRich/DreamRich/issues/56)
   * Criar factory de objetivos - [Issue 57](https://github.com/DreamRich/DreamRich/issues/57)
   * Implementar gráfico de objetivos - [Issue 58](https://github.com/DreamRich/DreamRich/issues/58)
   * Serializar objetivos - [Issue 59](https://github.com/DreamRich/DreamRich/issues/59)
   * Configurar urls (React/Django) - Objetivos - [Issue 73](https://github.com/DreamRich/DreamRich/issues/73)
+  * Implementar cálculos de objetivos - [Issue 93](https://github.com/DreamRich/DreamRich/issues/93)
+  * Formatar o valor total de objetivo no gráfico - [Issue 97](https://github.com/DreamRich/DreamRich/issues/97)
+  * Formatar a data inicial até a data de fim dos objetivos - [Issue 98](https://github.com/DreamRich/DreamRich/issues/98)
+  * Criar seed de população de bancos sobre os tipos de objetivos - [Issue 102](https://github.com/DreamRich/DreamRich/issues/102)
+  * Calcular o total gasto dos objetivos por ano - [Issue 106](https://github.com/DreamRich/DreamRich/issues/106)
+  * Calcular sobras anuais para objetivos - [Issue 107](https://github.com/DreamRich/DreamRich/issues/107)
   * Implementar formulário de objetivos 
   * Implementar layout da tela de objetivos
-  * Implementar cálculos de objetivos
-  * Formatar o valor total de objetivo no gráfico
-  * Formatar a data inicial até a data de fim dos objetivos
 
 ## Plano de Investimento 
 
 * Determinar patrimônio atual
-    * Patrimônio Atual não Utilizado como Investimentos - [Issue 55](https://github.com/DreamRich/DreamRich/issues/55)
+
+  * Patrimônio Atual não Utilizado como Investimentos - [Issue 55](https://github.com/DreamRich/DreamRich/issues/55)
   * Implementar Patrimônio Atual Investimentos Líquido - [Issue 64](https://github.com/DreamRich/DreamRich/issues/64)
   * Serializar Patrimônio Atual Investimentos Líquido - [Issue 65](https://github.com/DreamRich/DreamRich/issues/65)
   * Implementar Patrimônio Atual não Utilizado como Investimentos - [Issue 66](https://github.com/DreamRich/DreamRich/issues/66)
@@ -74,39 +79,39 @@
 * Implementar expectativas de aumento ou diminuição da renda - [Issue 68](https://github.com/DreamRich/DreamRich/issues/68)
 
 * Estimar custo fixo
+
   * Implementar formulário de custo fixo - [Issue 71](https://github.com/DreamRich/DreamRich/issues/71)
   * Configurar urls (React/Django) - Custo fixo - [Issue 74](https://github.com/DreamRich/DreamRich/issues/74)
+  * Expectativa de aumento ou diminuição de custos fixos - [Issue 103](https://github.com/DreamRich/DreamRich/issues/103)
 
 * Estimar patrimônio
+
   * Implementar serialização das classes de patrimônio - [Issue 69](https://github.com/DreamRich/DreamRich/issues/69)
   * Configurar urls (React/Django) - Patrimônio - [Issue 72](https://github.com/DreamRich/DreamRich/issues/72)
   * Testar patrimônio - [Issue 76](https://github.com/DreamRich/DreamRich/issues/76)
 
-* Expectativa de aumento ou diminuição de custos fixos
-* Calcular sobra necessária para aposentadoria
-* Expectativa de aumento de renda atual
-* Calcular o total gasto dos objetivos por ano
-* Calcular sobras anuais para objetivos
+* Calcular sobra necessária para aposentadoria - [Issue 104](https://github.com/DreamRich/DreamRich/issues/104)
+* Expectativa de aumento de renda atual  - [Issue 105](https://github.com/DreamRich/DreamRich/issues/105)
+
 * Patrimônio necessário para aposentadoria
 * Calcular ganho real referente ao cdi
 * Implementar Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta
 * Serializar Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta
 
 * Implementar formulário de patrimônio
-* Criar seed de população de bancos sobre os tipos de objetivos
 
 ## Gerência de configuração de software
 
 * Configurar integração contínua - [Issue 31](https://github.com/DreamRich/DreamRich/issues/31)
 * Script de suporte ao desenvolvimento - [Issue 34](https://github.com/DreamRich/DreamRich/issues/34)
-* Consertar integrações contínuas
+* Consertar integrações contínuas - [Issue 92](https://github.com/DreamRich/DreamRich/issues/92)
 
 ## Gerais
 
 * Separar auth do app client - [Issue 49](https://github.com/DreamRich/DreamRich/issues/49)
 * Permissões de acesso a rota - [Issue 52](https://github.com/DreamRich/DreamRich/issues/52)
-* Criar métodos para FECTH na API
-* Criar dispache da arquitetura flux
+* Criar métodos para FECTH na API - [Issue 89](https://github.com/DreamRich/DreamRich/issues/89)
+* Criar dispache da arquitetura flux  - [Issue 90](https://github.com/DreamRich/DreamRich/issues/90)
 
 
 
