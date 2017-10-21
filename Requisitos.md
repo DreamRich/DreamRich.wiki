@@ -13,7 +13,7 @@
 * Criar storage para login - [Issue 91](https://github.com/DreamRich/DreamRich/issues/91)
 * Poder adicionar vários dependentes para um active_client no cadastro de cliente - front-end - [Issue 99](https://github.com/DreamRich/DreamRich/issues/99)
 * Change password form - [Issue 109](https://github.com/DreamRich/DreamRich/issues/109)
-* Submissão de endereço não está funcionando
+* Submissão de endereço não está funcionando - [Issue 125](https://github.com/DreamRich/DreamRich/issues/125)
 
 ## Automatização de cálculos
 
@@ -63,6 +63,7 @@
   * Calcular o total gasto dos objetivos por ano - [Issue 106](https://github.com/DreamRich/DreamRich/issues/106)
   * Calcular sobras anuais para objetivos - [Issue 107](https://github.com/DreamRich/DreamRich/issues/107)
   * Calcular o recurso total focado para os objetivo anual - [Issue 108](https://github.com/DreamRich/DreamRich/issues/108)
+  * Configurar endpoint para array de sobras para objetivos - [Issue 139](https://github.com/DreamRich/DreamRich/issues/139)
   * Implementar formulário de objetivos 
   * Implementar layout da tela de objetivos
 
@@ -75,8 +76,6 @@
   * Serializar Patrimônio Atual Investimentos Líquido - [Issue 65](https://github.com/DreamRich/DreamRich/issues/65)
   * Implementar Patrimônio Atual não Utilizado como Investimentos - [Issue 66](https://github.com/DreamRich/DreamRich/issues/66)
   * Serializar Patrimônio Atual não Utilizado como Investimentos - [Issue 67](https://github.com/DreamRich/DreamRich/issues/67)
-
-* Implementar expectativas de aumento ou diminuição da renda - [Issue 68](https://github.com/DreamRich/DreamRich/issues/68)
 
 * Estimar custo fixo
 
@@ -94,10 +93,10 @@
 * Calcular sobra necessária para aposentadoria - [Issue 104](https://github.com/DreamRich/DreamRich/issues/104)
 * Expectativa de aumento de renda atual  - [Issue 105](https://github.com/DreamRich/DreamRich/issues/105)
 * Calcular ganho real referente ao cdi - [Issue 123](https://github.com/DreamRich/DreamRich/issues/123)
+* Implementar expectativas de aumento ou diminuição da renda - [Issue 68](https://github.com/DreamRich/DreamRich/issues/68)
 
 * Implementar Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta
 * Serializar Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta
-
 * Implementar formulário de patrimônio
 
 ## Gerência de configuração de software
