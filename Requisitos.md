@@ -12,9 +12,8 @@
 * AllowAny nas páginas de Login e Reset - [Issue 88](https://github.com/DreamRich/DreamRich/issues/88)
 * Criar storage para login - [Issue 91](https://github.com/DreamRich/DreamRich/issues/91)
 * Poder adicionar vários dependentes para um active_client no cadastro de cliente - front-end - [Issue 99](https://github.com/DreamRich/DreamRich/issues/99)
+* Change password form - [Issue 109](https://github.com/DreamRich/DreamRich/issues/109)
 * Submissão de endereço não está funcionando
-* Change password form
-
 
 ## Automatização de cálculos
 
@@ -63,6 +62,7 @@
   * Criar seed de população de bancos sobre os tipos de objetivos - [Issue 102](https://github.com/DreamRich/DreamRich/issues/102)
   * Calcular o total gasto dos objetivos por ano - [Issue 106](https://github.com/DreamRich/DreamRich/issues/106)
   * Calcular sobras anuais para objetivos - [Issue 107](https://github.com/DreamRich/DreamRich/issues/107)
+  * Calcular o recurso total focado para os objetivo anual - [Issue 108](https://github.com/DreamRich/DreamRich/issues/108)
   * Implementar formulário de objetivos 
   * Implementar layout da tela de objetivos
 
@@ -89,12 +89,12 @@
   * Implementar serialização das classes de patrimônio - [Issue 69](https://github.com/DreamRich/DreamRich/issues/69)
   * Configurar urls (React/Django) - Patrimônio - [Issue 72](https://github.com/DreamRich/DreamRich/issues/72)
   * Testar patrimônio - [Issue 76](https://github.com/DreamRich/DreamRich/issues/76)
+  * Patrimônio necessário para aposentadoria - [Issue 120](https://github.com/DreamRich/DreamRich/issues/120)
 
 * Calcular sobra necessária para aposentadoria - [Issue 104](https://github.com/DreamRich/DreamRich/issues/104)
 * Expectativa de aumento de renda atual  - [Issue 105](https://github.com/DreamRich/DreamRich/issues/105)
+* Calcular ganho real referente ao cdi - [Issue 123](https://github.com/DreamRich/DreamRich/issues/123)
 
-* Patrimônio necessário para aposentadoria
-* Calcular ganho real referente ao cdi
 * Implementar Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta
 * Serializar Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta
 
