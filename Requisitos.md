@@ -1,5 +1,3 @@
-# Features
-
 ## Automatização de cálculos 
 
 Todas as fórmulas utilizadas na planilha eletrônica DreamRich devem ser calculadas pelo software de forma automatizada, isto inclui valores intermediários exigidos pelas fórmulas. Os dados básicos necessários para as fórmulas poderão vir de: entrada de dados do usuário; API do Banco Central ou entidades financeiras regulamentadas.
