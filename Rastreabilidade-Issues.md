@@ -138,6 +138,13 @@
 
 ## Análise de riscos
 
+* Implementar Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta - [Issue 62](https://github.com/DreamRich/DreamRich/issues/62)
+* Criar model para Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta - [Issue 172](https://github.com/DreamRich/DreamRich/issues/172)
+* Calcular Reserva de emergência - [Issue 173](https://github.com/DreamRich/DreamRich/issues/173)
+* Calcular patrimônio total na independência financeira - [Issue 176](https://github.com/DreamRich/DreamRich/issues/176)
+* Suporte Proteção usando app de patrimônio - [Issue 177](https://github.com/DreamRich/DreamRich/issues/177)
+* Filtrar objetivos que irão ser rentabilizados - [Issue 224](https://github.com/DreamRich/DreamRich/issues/224)
+
 ## Gerência de configuração de software
 
 * Configurar integração contínua - [Issue 31](https://github.com/DreamRich/DreamRich/issues/31)
