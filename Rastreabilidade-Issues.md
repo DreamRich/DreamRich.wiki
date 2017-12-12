@@ -40,6 +40,8 @@
 
 ## Gerenciamento de usuários
 
+* Adicionar componentes ao DASHBOARD - [Issue 227](https://github.com/DreamRich/DreamRich/issues/227)
+
 ## Gerenciamento de administradores
 
 * Criar roles de permissões - [Issue 37](https://github.com/DreamRich/DreamRich/issues/37)
