@@ -99,6 +99,14 @@
 * Serializar Necessidade de Liquidez para Manter a Qualidade de Vida da Família na Falta
 * Implementar formulário de patrimônio
 
+## Independência financeira
+
+## Financiamentos e empréstimos
+
+## Ativos financeiros
+
+## Análise de riscos
+
 ## Gerência de configuração de software
 
 * Configurar integração contínua - [Issue 31](https://github.com/DreamRich/DreamRich/issues/31)
@@ -111,6 +119,11 @@
 * Permissões de acesso a rota - [Issue 52](https://github.com/DreamRich/DreamRich/issues/52)
 * Criar métodos para FECTH na API - [Issue 89](https://github.com/DreamRich/DreamRich/issues/89)
 * Criar dispache da arquitetura flux  - [Issue 90](https://github.com/DreamRich/DreamRich/issues/90)
+
+## Documentação
+
+* Documentar endpoints - [Issue - 181](https://github.com/DreamRich/DreamRich/issues/181)
+* Documentar permissões - [Issue - 232](https://github.com/DreamRich/DreamRich/issues/232)
 
 
 
