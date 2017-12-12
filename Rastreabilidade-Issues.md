@@ -94,6 +94,7 @@
   * Implementar formulário de custo fixo - [Issue 71](https://github.com/DreamRich/DreamRich/issues/71)
   * Configurar urls (React/Django) - Custo fixo - [Issue 74](https://github.com/DreamRich/DreamRich/issues/74)
   * Expectativa de aumento ou diminuição de custos fixos - [Issue 103](https://github.com/DreamRich/DreamRich/issues/103)
+  * Aplicar layout no formulário de custo fixo - [Issue 193](https://github.com/DreamRich/DreamRich/issues/193)
 
 * Estimar patrimônio
 
@@ -101,6 +102,7 @@
   * Configurar urls (React/Django) - Patrimônio - [Issue 72](https://github.com/DreamRich/DreamRich/issues/72)
   * Testar patrimônio - [Issue 76](https://github.com/DreamRich/DreamRich/issues/76)
   * Patrimônio necessário para aposentadoria - [Issue 120](https://github.com/DreamRich/DreamRich/issues/120)
+  * Aplicar stepper no formulário de patrimônio - [Issue 194](https://github.com/DreamRich/DreamRich/issues/194)
 
 * Calcular sobra necessária para aposentadoria - [Issue 104](https://github.com/DreamRich/DreamRich/issues/104)
 * Expectativa de aumento de renda atual  - [Issue 105](https://github.com/DreamRich/DreamRich/issues/105)
