@@ -127,6 +127,15 @@
 
 ## Ativos financeiros
 
+* Adicionar campos na model de ativos - [Issue 144](https://github.com/DreamRich/DreamRich/issues/144)
+* Criar model de gerenciar ativos - [Issue 145](https://github.com/DreamRich/DreamRich/issues/145)
+* Gerenciamento de ativos - [Issue 146](https://github.com/DreamRich/DreamRich/issues/146)
+* Preparar os dados para o gráfico de tipos de ativos - [Issue 187](https://github.com/DreamRich/DreamRich/issues/187)
+* Serializar dados dados para o gráfico de tipos de ativos - [Issue 188](https://github.com/DreamRich/DreamRich/issues/188)
+* View dados para o gráfico de tipos de ativos - [Issue 189](https://github.com/DreamRich/DreamRich/issues/189)
+* Configurar url para os dados do gráfico de tipos de ativos - [Issue 190](https://github.com/DreamRich/DreamRich/issues/190)
+* Preparar os dados para o gráfico de ativos - [Issue 207](https://github.com/DreamRich/DreamRich/issues/207)
+
 ## Análise de riscos
 
 ## Gerência de configuração de software
