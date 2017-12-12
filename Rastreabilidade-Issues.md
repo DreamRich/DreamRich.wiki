@@ -3,7 +3,9 @@
 * Criar cliente - [Issue 11](https://github.com/DreamRich/DreamRich/issues/11)
 * Login - [Issue 26](https://github.com/DreamRich/DreamRich/issues/26)
 * Timelimit - [Issue 27](https://github.com/DreamRich/DreamRich/issues/27)
+* Implementar front-end da tela de cadastro de clientes - [Issue 45](https://github.com/DreamRich/DreamRich/issues/45)
 * Implementar validações das models - [Issue 54](https://github.com/DreamRich/DreamRich/issues/54)
+* Impedir client e active_client de serem criados com o mesmo cpf - [Issue 75](https://github.com/DreamRich/DreamRich/issues/75)
 * Problema com campo FormsyDate - [Issue 78](https://github.com/DreamRich/DreamRich/issues/78)
 * Adicionar campos para seleção do estado e país no cadastro do cliente - [Issue 79](https://github.com/DreamRich/DreamRich/issues/79)
 * Alterar formato da data durante a submissão - [Issue 82](https://github.com/DreamRich/DreamRich/issues/82)
@@ -14,6 +16,9 @@
 * Poder adicionar vários dependentes para um active_client no cadastro de cliente - front-end - [Issue 99](https://github.com/DreamRich/DreamRich/issues/99)
 * Change password form - [Issue 109](https://github.com/DreamRich/DreamRich/issues/109)
 * Submissão de endereço não está funcionando - [Issue 125](https://github.com/DreamRich/DreamRich/issues/125)
+* Criar store 'container' para os formulários - [Issue 196](https://github.com/DreamRich/DreamRich/issues/196) 
+* Criar redirecionamentos apos login e logout - [Issue 200](https://github.com/DreamRich/DreamRich/issues/200) 
+* Botão editar ou salvar nos subForms - [Issue 235](https://github.com/DreamRich/DreamRich/issues/235)
 
 ## Automatização de cálculos
 
