@@ -29,12 +29,14 @@
 * Automação de cálculo Taxa Equivalente - [Issue 16](https://github.com/DreamRich/DreamRich/issues/16)
 * Automação cálculo de Ganho Real Líquido Anual Sugerido - [Issue 17](https://github.com/DreamRich/DreamRich/issues/17)
 * Automação cálculo de Ganho Real Líquido Anual - [Issue 18](https://github.com/DreamRich/DreamRich/issues/18)
+* Calcular gasto anual total com seguro - [Issue 19](https://github.com/DreamRich/DreamRich/issues/19)
 * Automação de cálculo Ganho real anual - [Issue 20](https://github.com/DreamRich/DreamRich/issues/20)
 * Estimar Patrimônio - [Issue 21](https://github.com/DreamRich/DreamRich/issues/21)
 * Automação de cálculo de Patrimônio Atual Investimentos Imobilizado - [Issue 22](https://github.com/DreamRich/DreamRich/issues/22)
 * Estimar custo fixo - [Issue 23](https://github.com/DreamRich/DreamRich/issues/23)
 * Estimar sobras - [Issue 24](https://github.com/DreamRich/DreamRich/issues/24)
 * Estimar prestações - [Issue 25](https://github.com/DreamRich/DreamRich/issues/25)
+* Realizar cálculo de tabela - [Issue 32](https://github.com/DreamRich/DreamRich/issues/32)
 
 ## Gerenciamento de usuários
 
