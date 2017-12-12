@@ -73,6 +73,9 @@
   * Calcular sobras anuais para objetivos - [Issue 107](https://github.com/DreamRich/DreamRich/issues/107)
   * Calcular o recurso total focado para os objetivo anual - [Issue 108](https://github.com/DreamRich/DreamRich/issues/108)
   * Configurar endpoint para array de sobras para objetivos - [Issue 139](https://github.com/DreamRich/DreamRich/issues/139)
+  * Recuperar a pk certa para os gráficos de objetivos - [Issue 149](https://github.com/DreamRich/DreamRich/issues/149)
+  * Aplicar layout para formulário de objetivos - [Issue 195](https://github.com/DreamRich/DreamRich/issues/195)
+  * Calcular o total gasto com um objetivo - [Issue 223](https://github.com/DreamRich/DreamRich/issues/223)
   * Implementar formulário de objetivos 
   * Implementar layout da tela de objetivos
 
