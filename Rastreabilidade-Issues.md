@@ -122,6 +122,9 @@
 
 ## Financiamentos e empréstimos
 
+* Reorganizar model de Dívidas - [Issue 159](https://github.com/DreamRich/DreamRich/issues/159)
+* Reorganizar calculo current_net_investment - [Issue 164](https://github.com/DreamRich/DreamRich/issues/164)
+
 ## Ativos financeiros
 
 ## Análise de riscos
