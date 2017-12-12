@@ -115,6 +115,11 @@
 
 ## Independência financeira
 
+* Mudança de data atual para data de inicio no planejamento financeiro - [Issue 131](https://github.com/DreamRich/DreamRich/issues/131)
+* Testar um caso do metodo remain_necessary_for_retirement - [Issue 135](https://github.com/DreamRich/DreamRich/issues/135)
+* Refatorar FinancialPlanning - [Issue 136](https://github.com/DreamRich/DreamRich/issues/136)
+* Acumulado de previdência - [Issue 174](https://github.com/DreamRich/DreamRich/issues/174)
+
 ## Financiamentos e empréstimos
 
 ## Ativos financeiros
