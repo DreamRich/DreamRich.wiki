@@ -33,7 +33,6 @@
 * Automação de cálculo Ganho real anual - [Issue 20](https://github.com/DreamRich/DreamRich/issues/20)
 * Estimar Patrimônio - [Issue 21](https://github.com/DreamRich/DreamRich/issues/21)
 * Automação de cálculo de Patrimônio Atual Investimentos Imobilizado - [Issue 22](https://github.com/DreamRich/DreamRich/issues/22)
-* Estimar prestações - [Issue 25](https://github.com/DreamRich/DreamRich/issues/25)
 * Realizar cálculo de tabela - [Issue 32](https://github.com/DreamRich/DreamRich/issues/32)
 
 ## Gerenciamento de usuários
@@ -124,6 +123,7 @@
 
 * Reorganizar model de Dívidas - [Issue 159](https://github.com/DreamRich/DreamRich/issues/159)
 * Reorganizar calculo current_net_investment - [Issue 164](https://github.com/DreamRich/DreamRich/issues/164)
+* Estimar prestações - [Issue 25](https://github.com/DreamRich/DreamRich/issues/25)
 
 ## Ativos financeiros
 
