@@ -33,8 +33,6 @@
 * Automação de cálculo Ganho real anual - [Issue 20](https://github.com/DreamRich/DreamRich/issues/20)
 * Estimar Patrimônio - [Issue 21](https://github.com/DreamRich/DreamRich/issues/21)
 * Automação de cálculo de Patrimônio Atual Investimentos Imobilizado - [Issue 22](https://github.com/DreamRich/DreamRich/issues/22)
-* Estimar custo fixo - [Issue 23](https://github.com/DreamRich/DreamRich/issues/23)
-* Estimar sobras - [Issue 24](https://github.com/DreamRich/DreamRich/issues/24)
 * Estimar prestações - [Issue 25](https://github.com/DreamRich/DreamRich/issues/25)
 * Realizar cálculo de tabela - [Issue 32](https://github.com/DreamRich/DreamRich/issues/32)
 
@@ -95,6 +93,8 @@
   * Configurar urls (React/Django) - Custo fixo - [Issue 74](https://github.com/DreamRich/DreamRich/issues/74)
   * Expectativa de aumento ou diminuição de custos fixos - [Issue 103](https://github.com/DreamRich/DreamRich/issues/103)
   * Aplicar layout no formulário de custo fixo - [Issue 193](https://github.com/DreamRich/DreamRich/issues/193)
+ 
+* Estimar sobras - [Issue 24](https://github.com/DreamRich/DreamRich/issues/24)
 
 * Estimar patrimônio
 
